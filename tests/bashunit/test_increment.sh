@@ -64,6 +64,11 @@ function data_increment_with_pre_release() {
 	echo "1.0.0" "1.0.1-alpha";
 }
 
+function data_increment_with_build() {
+	echo "0.0.0" "0.0.1+123";
+	echo "1.0.0" "1.0.1+123";
+}
+
 function data_increment_with_pre_release_and_build() {
 	echo "0.0.0" "0.0.1-alpha+123";
 	echo "1.0.0" "1.0.1-alpha+123";
