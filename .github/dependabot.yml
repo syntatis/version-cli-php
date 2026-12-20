@@ -11,5 +11,4 @@ updates:
     ignore:
       # PHPUnit 10+ requires PHP 8.1+, while the project still supports PHP 7.4.
       - dependency-name: "phpunit/phpunit"
-        update-types:
-          - "version-update:semver-major"
+        versions: [">=10.0"]
