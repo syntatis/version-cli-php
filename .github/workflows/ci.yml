@@ -107,7 +107,7 @@ jobs:
 
       - name: Install bashunit
         run: |
-          curl -s https://bashunit.typeddevs.com/install.sh > install.sh
+          curl -fsSL https://bashunit.com/install.sh > install.sh
           chmod +x install.sh
           ./install.sh
 
