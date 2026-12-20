@@ -79,7 +79,15 @@ jobs:
       fail-fast: true
       max-parallel: 3
       matrix:
-        php-version: ["7.4", "8.0", "8.1", "8.2", "8.3", "8.4"]
+        php-version:
+          - "7.4"
+          - "8.0"
+          - "8.1"
+          - "8.2"
+          - "8.3"
+          - "8.4"
+          - "8.5"
+          - "8.6"
         dependencies: [lowest, highest]
         os: [windows-latest, ubuntu-latest]
 
@@ -99,7 +107,7 @@ jobs:
 
       - name: Install bashunit
         run: |
-          curl -s https://bashunit.typeddevs.com/install.sh > install.sh
+          curl -fsSL https://bashunit.com/install.sh > install.sh
           chmod +x install.sh
           ./install.sh
 
